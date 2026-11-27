@@ -1,0 +1,202 @@
+body {
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 16px;
+  color: #1b2a41;
+  background-color: #dcebff;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Menu */
+nav {
+  background-color: transparent;
+  text-align: right;
+  padding: 25px 60px;
+}
+
+nav a {
+  color: #1b2a41;
+  margin: 0 8px;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  border-radius: 20px;
+}
+
+nav a:hover {
+  background-color: #1b3a5c;
+  color: white;
+}
+
+/* Conteúdo das páginas (sem caixa, ocupa a largura toda) */
+.conteudo {
+  padding: 10px 8% 40px 8%;
+}
+
+h2 {
+  color: #1b3a5c;
+  font-family: Georgia, serif;
+  font-size: 34px;
+  margin-top: 10px;
+}
+
+h3 {
+  color: #0f8f7e;
+  font-size: 21px;
+}
+
+p {
+  line-height: 1.7;
+}
+
+hr {
+  border: none;
+  height: 3px;
+  background-color: #b3d0f2;
+  margin: 20px 0;
+}
+
+a {
+  color: #1b3a5c;
+}
+
+li {
+  line-height: 1.8;
+}
+
+/* Tabelas */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: center;
+}
+
+th {
+  background-color: #1b3a5c;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+  background-color: #f3f8ff;
+}
+
+tr:nth-child(even) td {
+  background-color: #c8ddf7;
+}
+
+/* Projectos */
+.projecto {
+  display: flex;
+  align-items: center;
+  background-color: #f3f8ff;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.projecto img {
+  width: 300px;
+  border-radius: 10px;
+  margin-right: 30px;
+}
+
+.projecto h3 {
+  margin-top: 0;
+}
+
+/* Formulário */
+input, textarea {
+  border: none;
+  background-color: #f3f8ff;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 16px;
+}
+
+input[type="submit"] {
+  background-color: #1b3a5c;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #0f8f7e;
+}
+
+/* Rodapé */
+footer {
+  background-color: #1b3a5c;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 15px;
+}
+
+/* ===== Página inicial ===== */
+.principal {
+  display: flex;
+  align-items: center;
+  min-height: 75vh;
+  padding: 20px 8%;
+}
+
+.principal img {
+  width: 270px;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 25px;
+}
+
+.texto-principal {
+  margin-left: 50px;
+}
+
+.texto-principal h1 {
+  font-family: Georgia, serif;
+  font-size: 66px;
+  color: #1b3a5c;
+  margin: 0 0 15px 0;
+}
+
+.texto-principal h1 span {
+  color: #0f8f7e;
+}
+
+.texto-principal p {
+  font-size: 19px;
+  max-width: 620px;
+}
+
+.botao {
+  display: inline-block;
+  background-color: #1b3a5c;
+  color: white;
+  padding: 13px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-right: 12px;
+}
+
+.botao-claro {
+  background-color: #f3f8ff;
+  color: #1b3a5c;
+}
+
+.botao:hover {
+  background-color: #0f8f7e;
+  color: white;
+}
+
+/*nav*/
+nav {POSITION:FIXED;
+top:0 ;
+left: 0;
+width: 100%;background-color :transparent;
+padding: 15px;
+z-index: 1000;
+}
